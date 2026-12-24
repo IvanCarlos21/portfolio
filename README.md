@@ -7,9 +7,13 @@ Site statique en HTML et CSS, sans build ni dépendance, déployé sur Vercel.
 
 Un push sur une branche crée une preview Vercel ; un push sur `main` met à jour la production.
 
-## Activer le formulaire
+## Formulaire de contact
 
-Dans `public/index.html`, remplacer `VOTRE_ID` par l'identifiant du formulaire Formspree.
+Les messages passent par Formspree (`action` du formulaire dans `public/index.html`).
+
+## Thème
+
+Mode clair par défaut ; le bouton de l’en-tête passe en mode sombre et le choix est mémorisé (`public/theme.js`).
 
 ## Ajouter un projet personnel
 

@@ -2,14 +2,9 @@
 const form = document.getElementById('formulaire');
 const etat = document.getElementById('etat');
 const bouton = form.querySelector('button');
-const secours = 'Écrivez-moi à ivan.tankeu@outlook.com.';
 
 form.addEventListener('submit', async (e) => {
   e.preventDefault();
-  if (form.action.endsWith('VOTRE_ID')) {
-    etat.textContent = `Le formulaire n’est pas encore activé. ${secours}`;
-    return;
-  }
   bouton.disabled = true;
   etat.textContent = 'Envoi en cours…';
   try {
