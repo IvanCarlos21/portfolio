@@ -1,0 +1,9 @@
+# Données personnelles : le CV ne doit jamais être publié
+*.pdf
+
+# Fichiers de travail du logo (la version utilisée est dans public/)
+/*.png
+
+.vercel
+.impeccable/
+.claude/
