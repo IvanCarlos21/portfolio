@@ -1,5 +1,6 @@
 // Mode clair par défaut ; le choix du visiteur est mémorisé dans son navigateur.
 const racine = document.documentElement;
+racine.classList.add('js');
 const lire = () => { try { return localStorage.getItem('theme'); } catch { return null; } };
 
 const appliquer = (theme) => {

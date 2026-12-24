@@ -3,6 +3,7 @@
 Site statique en HTML et CSS, sans build ni dépendance, déployé sur Vercel.
 
 - `public/` : le site (seul dossier publié)
+- `public/app.js` : train de l’accueil, parcours des missions, correspondances outils et clients
 - `vercel.json` : dossier de sortie, en-têtes de sécurité et cache
 
 Un push sur une branche crée une preview Vercel ; un push sur `main` met à jour la production.

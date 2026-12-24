@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Ivan Tankeu, ingénieur cloud / DevOps</title>
-<meta name="description" content="Ivan Tankeu, ingénieur cloud / DevOps spécialisé AWS. Terraform, Ansible, Jenkins, GitLab CI, Kubernetes : expériences, compétences et contact.">
+<meta name="description" content="Ivan Tankeu, ingénieur cloud / DevOps spécialisé AWS. Terraform, Ansible, Jenkins, GitLab CI, Kubernetes : missions, compétences et contact.">
 <meta name="theme-color" content="#ffffff">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="fr_FR">
@@ -17,6 +17,7 @@
 <link rel="stylesheet" href="/style.css">
 <script src="/theme.js"></script>
 <script src="/contact.js" defer></script>
+<script src="/app.js" defer></script>
 </head>
 <body>
 <a class="skip" href="#contenu">Aller au contenu</a>
@@ -29,7 +30,7 @@
     </a>
     <nav aria-label="Navigation principale">
       <ul>
-        <li><a href="#experiences">Expériences</a></li>
+        <li><a href="#experiences">Missions</a></li>
         <li><a href="#competences">Compétences</a></li>
         <li class="large"><a href="#certifications">Certifications</a></li>
         <li><a href="#contact">Contact</a></li>
@@ -46,184 +47,202 @@
 
 <section id="accueil" class="hero" aria-labelledby="titre">
   <div class="wrap">
-    <h1 id="titre">J’automatise les infrastructures cloud, du&nbsp;build au&nbsp;run.</h1>
-    <p class="lead">Ingénieur cloud / DevOps spécialisé AWS, certifié Solutions Architect. Terraform et Ansible pour l’infrastructure, Jenkins et GitLab CI pour les déploiements. Plus de 5 ans d’expérience, dans l’énergie, la banque, l’automobile et le ferroviaire.</p>
-    <p class="actions">
-      <a class="btn btn-main" href="#experiences">Voir mes expériences</a>
-      <a class="btn" href="#contact">Me contacter</a>
-    </p>
+    <div class="intro">
+      <h1 id="titre">J’automatise les infrastructures cloud, du&nbsp;build&nbsp;au&nbsp;run.</h1>
+      <p class="lead">Ingénieur cloud / DevOps spécialisé AWS. Plus de 5 ans de missions, chez SNCF Réseau, EDF, BNP Paribas et Stellantis.</p>
+      <p class="actions">
+        <a class="btn btn-main" href="#experiences">Parcourir mes missions</a>
+        <a class="btn" href="#contact">Me contacter</a>
+      </p>
+    </div>
+    <div class="circuit">
+      <svg viewBox="0 0 480 400" role="img" aria-label="Plan de ligne en boucle : Git, Jenkins, Terraform, Ansible, AWS, Grafana, puis retour à Git. Un train y circule du build au run.">
+        <path class="voie voie-b" d="M0 120C40 120 44 160 60 210"/>
+        <path class="voie voie-b" d="M420 210C436 260 440 300 480 300"/>
+        <path id="boucle" class="voie" pathLength="100" d="M120 90H360A60 60 0 0 1 420 150V270A60 60 0 0 1 360 330H120A60 60 0 0 1 60 270V150A60 60 0 0 1 120 90Z"/>
+        <path class="train" pathLength="100" d="M120 90H360A60 60 0 0 1 420 150V270A60 60 0 0 1 360 330H120A60 60 0 0 1 60 270V150A60 60 0 0 1 120 90Z"/>
+        <path class="train vitres" pathLength="100" d="M120 90H360A60 60 0 0 1 420 150V270A60 60 0 0 1 360 330H120A60 60 0 0 1 60 270V150A60 60 0 0 1 120 90Z"/>
+        <g class="arrets">
+          <circle cx="130" cy="90" r="11"/><circle cx="350" cy="90" r="11"/><circle cx="420" cy="210" r="11"/>
+          <circle cx="350" cy="330" r="11"/><circle cx="130" cy="330" r="11"/><circle cx="60" cy="210" r="11"/>
+        </g>
+        <g class="noms">
+          <text x="130" y="62" text-anchor="middle">Git</text><text x="350" y="62" text-anchor="middle">Jenkins</text>
+          <text x="396" y="216" text-anchor="end">Terraform</text><text x="350" y="370" text-anchor="middle">Ansible</text>
+          <text x="130" y="370" text-anchor="middle">AWS</text><text x="84" y="216">Grafana</text>
+        </g>
+        <g class="phases"><text x="240" y="160" text-anchor="middle">build</text><text x="240" y="288" text-anchor="middle">run</text></g>
+      </svg>
+      <button id="pause" class="pause" type="button" hidden>Arrêter le train</button>
+    </div>
   </div>
 </section>
 
-<nav class="ligne" aria-label="Parcours en un coup d’œil">
+<section id="experiences" class="aplat voyage" aria-labelledby="t-exp">
   <div class="wrap">
-    <ol>
-      <li><a href="#exp-veolia"><strong>Veolia (SARP)</strong><span>Alternance</span><span>2020</span></a></li>
-      <li><a href="#exp-edifixio"><strong>Edifixio</strong><span>Monitoring AWS</span><span>2022</span></a></li>
-      <li><a href="#exp-automobile"><strong>Atos</strong><span>Automobile</span><span>2022</span></a></li>
-      <li><a href="#exp-banque"><strong>Atos</strong><span>Banque</span><span>2024</span></a></li>
-      <li><a href="#exp-energie-prod"><strong>Atos</strong><span>Énergie, production</span><span>2025</span></a></li>
-      <li><a href="#exp-energie-devops"><strong>Atos</strong><span>Énergie, DevSecOps</span><span>2025</span></a></li>
-      <li class="terminus"><a href="#exp-ferroviaire"><strong>Atos</strong><span>Ferroviaire</span><span>Depuis 2026</span></a></li>
-    </ol>
-  </div>
-</nav>
+    <h2 id="t-exp">Mes missions, station par station</h2>
+    <div class="quai">
+      <div class="ligne" id="ligne" aria-labelledby="t-exp">
+        <span class="rame" aria-hidden="true"></span>
+        <a href="#exp-veolia"><strong>Veolia</strong><span>2020</span></a>
+        <a href="#exp-edifixio"><strong>Edifixio</strong><span>2022</span></a>
+        <a href="#exp-stellantis"><strong>Stellantis</strong><span>2022</span></a>
+        <a href="#exp-bnp"><strong>BNP Paribas</strong><span>2024</span></a>
+        <a href="#exp-edf-prod"><strong>EDF</strong><span>Production, 2025</span></a>
+        <a href="#exp-edf-devops"><strong>EDF</strong><span>DevSecOps, 2025</span></a>
+        <a href="#exp-sncf"><strong>SNCF Réseau</strong><span>2026</span></a>
+      </div>
+    </div>
 
-<section id="experiences" aria-labelledby="t-exp">
-  <div class="wrap">
-    <h2 id="t-exp">Expériences professionnelles</h2>
-    <ol class="stations">
-
-      <li id="exp-ferroviaire" class="actuel">
-        <p class="dates">Depuis août 2026</p>
-        <div class="mission">
-          <h3>Ops production</h3>
-          <p class="lieu">Atos, pour un client du secteur ferroviaire</p>
-          <p>Mises en production et gestion des incidents sur le socle système et middleware.</p>
+    <div class="missions">
+      <article id="exp-veolia" class="mission">
+        <header><h3>Veolia</h3><p class="role">Ingénieur cloud DevOps, en alternance</p><p>SARP, Nanterre<br>Nov. 2020 à fév. 2022</p></header>
+        <div>
+          <p class="defi">Migrer les serveurs vers AWS, puis les exploiter.</p>
           <ul>
-            <li>Maintien en condition opérationnelle : prise en charge, diagnostic et traitement des incidents de production.</li>
-            <li>Pilotage des mises en environnement, des mises en production et des campagnes de décommissionnement de serveurs obsolètes.</li>
-            <li>Rédaction et mise à jour des dossiers d’exploitation pour fiabiliser les procédures de run.</li>
-          </ul>
-          <p class="outils"><span>Environnement :</span> AWS, Azure, on-premise, Jenkins, Vault, GitLab, ServiceNow, Datadog</p>
-        </div>
-      </li>
-
-      <li id="exp-energie-devops">
-        <p class="dates">Nov. 2025 à mars 2026</p>
-        <div class="mission">
-          <h3>Ingénieur DevOps</h3>
-          <p class="lieu">Atos, pour un client du secteur de l’énergie</p>
-          <p>Accompagnement d’une transformation DevSecOps.</p>
-          <ul>
-            <li>Conception et maintenance de pipelines Jenkins (Jenkinsfile déclaratif, Groovy, Shared Libraries) et GitLab CI.</li>
-            <li>Développement de playbooks et rôles Ansible pour le déploiement et le provisioning d’environnements.</li>
-            <li>Gestion sécurisée des secrets dans les pipelines avec Vault et OpenBao.</li>
-            <li>Automatisation des mises en production et des tâches d’exploitation.</li>
-            <li>Installation et configuration de middlewares (Apache, Tomcat).</li>
-          </ul>
-          <p class="outils"><span>Environnement :</span> Ansible, Jenkins, GitLab CI, Git, OpenBao, Scrum</p>
-        </div>
-      </li>
-
-      <li id="exp-energie-prod">
-        <p class="dates">Juin à nov. 2025</p>
-        <div class="mission">
-          <h3>Ingénieur de production et exploitation systèmes</h3>
-          <p class="lieu">Atos, pour un client du secteur de l’énergie</p>
-          <p>Exploitation et gestion d’un parc de serveurs.</p>
-          <ul>
-            <li>Surveillance et gestion des incidents : diagnostic, analyse d’impact, résolution et escalade.</li>
-            <li>Administration de serveurs Windows et Linux, avec un focus sur la disponibilité et la performance.</li>
-            <li>Coordination avec les équipes projets et métiers lors des incidents majeurs.</li>
-            <li>Mise à jour de la documentation technique et des procédures d’exploitation.</li>
-          </ul>
-          <p class="outils"><span>Environnement :</span> Bash, Windows, Linux, ServiceNow, Agile</p>
-        </div>
-      </li>
-
-      <li id="exp-banque">
-        <p class="dates">Oct. 2024 à oct. 2025</p>
-        <div class="mission">
-          <h3>Ingénieur DevOps</h3>
-          <p class="lieu">Atos, pour un client du secteur bancaire</p>
-          <p>Maintenance et automatisation d’une plateforme ServiceNow.</p>
-          <ul>
-            <li>Scripts Shell pour automatiser des tâches jusque-là manuelles.</li>
-            <li>Automatisation des déploiements avec Terraform et Ansible.</li>
-            <li>Monitoring, support et maintenance de la plateforme sur des instances IBM Cloud.</li>
-          </ul>
-          <p class="outils"><span>Environnement :</span> Bash, Terraform, Ansible, Grafana, IBM Cloud, OpenVPN, Git</p>
-        </div>
-      </li>
-
-      <li id="exp-automobile">
-        <p class="dates">Oct. 2022 à juil. 2024</p>
-        <div class="mission">
-          <h3>Ingénieur cloud DevOps</h3>
-          <p class="lieu">Atos, pour un client du secteur automobile</p>
-          <p>Développement d’une infrastructure AWS modulaire.</p>
-          <ul>
-            <li>Déploiement et gestion d’infrastructures AWS avec Terraform.</li>
-            <li>Automatisation des configurations sous forme de rôles Ansible.</li>
-            <li>Mise en place de pipelines CI/CD intégrant Git et TeamCity.</li>
-            <li>Surveillance des infrastructures avec CloudWatch.</li>
-          </ul>
-          <p class="outils"><span>Environnement :</span> AWS, Terraform, Ansible, TeamCity, Git, Jira, Confluence</p>
-        </div>
-      </li>
-
-      <li id="exp-edifixio">
-        <p class="dates">Avr. 2022 à mai 2025</p>
-        <div class="mission">
-          <h3>Ingénieur cloud AWS</h3>
-          <p class="lieu">Edifixio, projet interne</p>
-          <p>Solution de monitoring sur AWS pour l’infogérance de clients.</p>
-          <ul>
-            <li>Développement de fonctions Lambda pour automatiser l’exploitation et collecter des métriques Kubernetes, RabbitMQ et AWS.</li>
-            <li>Participation à des architectures serverless avec API Gateway, Lambda et DynamoDB.</li>
-            <li>Correction et amélioration des API de la plateforme de monitoring.</li>
-            <li>Intégration des métriques EKS dans l’outil interne et création d’alarmes CloudWatch.</li>
-            <li>Validation des évolutions sur plusieurs comptes AWS avant mise en production.</li>
-          </ul>
-          <p class="outils"><span>Environnement :</span> AWS, Kubernetes, Terraform, Python (boto3), GitLab, Grafana, Sensu, iTop, OpenAPI, Postman</p>
-        </div>
-      </li>
-
-      <li id="exp-veolia">
-        <p class="dates">Nov. 2020 à fév. 2022</p>
-        <div class="mission">
-          <h3>Ingénieur cloud DevOps, en alternance</h3>
-          <p class="lieu">SARP (Veolia), Nanterre</p>
-          <p>Migration vers AWS et exploitation des serveurs.</p>
-          <ul>
-            <li>Migration des serveurs existants vers AWS et mise en place de services managés.</li>
-            <li>Mise en place d’une plateforme de déploiement continu et des procédures d’exploitation.</li>
-            <li>Automatisation des tâches serveur par scripts et intégration des serveurs dans l’Active Directory.</li>
+            <li>Migration des serveurs existants et mise en place de services managés AWS.</li>
+            <li>Plateforme de déploiement continu et procédures d’exploitation.</li>
+            <li>Tâches serveur automatisées par scripts, intégration dans l’Active Directory.</li>
             <li>Monitoring, sécurité des applications et réduction des coûts AWS.</li>
           </ul>
-          <p class="outils"><span>Environnement :</span> AWS (EC2, RDS, S3, VPC, CloudWatch, ECS), PowerShell, Bash</p>
+          <ul class="outils" aria-label="Environnement technique"><li>EC2</li><li>RDS</li><li>S3</li><li>VPC</li><li>CloudWatch</li><li>ECS</li><li>PowerShell</li><li>Bash</li></ul>
         </div>
-      </li>
-    </ol>
+      </article>
+
+      <article id="exp-edifixio" class="mission">
+        <header><h3>Edifixio</h3><p class="role">Ingénieur cloud AWS</p><p>Projet interne<br>Avr. 2022 à mai 2025</p></header>
+        <div>
+          <p class="defi">Construire le monitoring AWS des clients en infogérance.</p>
+          <ul>
+            <li>Fonctions Lambda pour automatiser l’exploitation et collecter des métriques Kubernetes, RabbitMQ et AWS.</li>
+            <li>Architectures serverless avec API Gateway, Lambda et DynamoDB.</li>
+            <li>Correction et amélioration des API de la plateforme.</li>
+            <li>Métriques EKS intégrées à l’outil interne, avec alarmes CloudWatch.</li>
+            <li>Validation sur plusieurs comptes AWS avant mise en production.</li>
+          </ul>
+          <ul class="outils" aria-label="Environnement technique"><li>Lambda</li><li>DynamoDB</li><li>EKS</li><li>Terraform</li><li>Python (boto3)</li><li>GitLab</li><li>Grafana</li><li>Sensu</li><li>OpenAPI</li></ul>
+        </div>
+      </article>
+
+      <article id="exp-stellantis" class="mission">
+        <header><h3>Stellantis</h3><p class="role">Ingénieur cloud DevOps</p><p>Avec Atos<br>Oct. 2022 à juil. 2024</p></header>
+        <div>
+          <p class="defi">Développer une infrastructure AWS modulaire.</p>
+          <ul>
+            <li>Déploiement et gestion des infrastructures AWS avec Terraform.</li>
+            <li>Configurations automatisées sous forme de rôles Ansible.</li>
+            <li>Pipelines CI/CD intégrant Git et TeamCity.</li>
+            <li>Surveillance des infrastructures avec CloudWatch.</li>
+          </ul>
+          <ul class="outils" aria-label="Environnement technique"><li>AWS</li><li>Terraform</li><li>Ansible</li><li>TeamCity</li><li>Git</li><li>Jira</li><li>Confluence</li></ul>
+        </div>
+      </article>
+
+      <article id="exp-bnp" class="mission">
+        <header><h3>BNP Paribas</h3><p class="role">Ingénieur DevOps</p><p>Avec Atos<br>Oct. 2024 à oct. 2025</p></header>
+        <div>
+          <p class="defi">Maintenir et automatiser la plateforme ServiceNow.</p>
+          <ul>
+            <li>Scripts Shell pour remplacer des tâches manuelles.</li>
+            <li>Déploiements automatisés avec Terraform et Ansible.</li>
+            <li>Monitoring, support et maintenance sur des instances IBM Cloud.</li>
+          </ul>
+          <ul class="outils" aria-label="Environnement technique"><li>Bash</li><li>Terraform</li><li>Ansible</li><li>Grafana</li><li>IBM Cloud</li><li>OpenVPN</li><li>Git</li></ul>
+        </div>
+      </article>
+
+      <article id="exp-edf-prod" class="mission">
+        <header><h3>EDF</h3><p class="role">Ingénieur de production et exploitation systèmes</p><p>Avec Atos<br>Juin à nov. 2025</p></header>
+        <div>
+          <p class="defi">Garder les serveurs disponibles et performants.</p>
+          <ul>
+            <li>Incidents de production : diagnostic, analyse d’impact, résolution et escalade.</li>
+            <li>Administration de serveurs Windows et Linux.</li>
+            <li>Coordination des équipes projets et métiers lors des incidents majeurs.</li>
+            <li>Documentation technique et procédures d’exploitation à jour.</li>
+          </ul>
+          <ul class="outils" aria-label="Environnement technique"><li>Linux</li><li>Windows</li><li>Bash</li><li>ServiceNow</li></ul>
+        </div>
+      </article>
+
+      <article id="exp-edf-devops" class="mission">
+        <header><h3>EDF</h3><p class="role">Ingénieur DevOps</p><p>Avec Atos<br>Nov. 2025 à mars 2026</p></header>
+        <div>
+          <p class="defi">Accompagner la transformation DevSecOps.</p>
+          <ul>
+            <li>Pipelines Jenkins (Jenkinsfile déclaratif, Groovy, Shared Libraries) et GitLab CI.</li>
+            <li>Playbooks et rôles Ansible pour déployer et provisionner les environnements.</li>
+            <li>Secrets sécurisés dans les pipelines avec Vault et OpenBao.</li>
+            <li>Mises en production et tâches d’exploitation automatisées.</li>
+            <li>Installation et configuration d’Apache et Tomcat.</li>
+          </ul>
+          <ul class="outils" aria-label="Environnement technique"><li>Jenkins</li><li>GitLab CI</li><li>Ansible</li><li>Vault</li><li>OpenBao</li><li>Git</li><li>Scrum</li></ul>
+        </div>
+      </article>
+
+      <article id="exp-sncf" class="mission">
+        <header><h3>SNCF Réseau</h3><p class="role">Ops production</p><p>Avec Atos<br>Depuis août 2026</p></header>
+        <div>
+          <p class="defi">Livrer en production et tenir le socle système et middleware.</p>
+          <ul>
+            <li>Prise en charge, diagnostic et traitement des incidents de production.</li>
+            <li>Pilotage des mises en environnement, des mises en production et du décommissionnement de serveurs obsolètes.</li>
+            <li>Dossiers d’exploitation rédigés et mis à jour pour fiabiliser le run.</li>
+          </ul>
+          <ul class="outils" aria-label="Environnement technique"><li>AWS</li><li>Azure</li><li>Jenkins</li><li>Vault</li><li>GitLab</li><li>ServiceNow</li><li>Datadog</li></ul>
+        </div>
+      </article>
+    </div>
+
+    <div class="commandes" hidden>
+      <button type="button" class="btn btn-ligne" id="precedent">Mission précédente</button>
+      <button type="button" class="btn btn-ligne" id="suivant">Mission suivante</button>
+    </div>
   </div>
 </section>
 
-<section id="competences" class="teinte" aria-labelledby="t-comp">
+<section id="competences" aria-labelledby="t-comp">
   <div class="wrap">
-    <h2 id="t-comp">Compétences</h2>
-    <dl class="domaines">
-      <div><dt>Cloud AWS</dt><dd>EC2, S3, RDS, VPC, Lambda, API Gateway, DynamoDB, CloudWatch</dd></div>
-      <div><dt>Conteneurs</dt><dd>Docker, Kubernetes, AWS EKS, ECS et ECR</dd></div>
-      <div><dt>CI/CD</dt><dd>Jenkins, GitLab CI, TeamCity, Git</dd></div>
-      <div><dt>Infrastructure as Code</dt><dd>Terraform, Ansible</dd></div>
-      <div><dt>Monitoring</dt><dd>Grafana, Prometheus, CloudWatch, Datadog, cAdvisor, Node Exporter</dd></div>
-      <div><dt>Réseau et sécurité</dt><dd>HashiCorp Vault, OpenBao, AWS Secrets Manager, VPC, OpenVPN</dd></div>
-      <div><dt>Scripting</dt><dd>Python, Bash, PowerShell, API REST</dd></div>
-      <div><dt>Systèmes</dt><dd>Linux, Windows</dd></div>
-      <div><dt>Méthodes et outils</dt><dd>Agile, Jira, Confluence, ServiceNow</dd></div>
-      <div><dt>Langues</dt><dd>Français (langue maternelle), anglais technique</dd></div>
-    </dl>
+    <h2 id="t-comp">Quel outil, chez quel client&nbsp;?</h2>
+    <p class="consigne">Choisissez un outil ou un client pour voir les correspondances.</p>
+    <div class="reseau" id="reseau">
+      <svg class="liens-reseau" aria-hidden="true"></svg>
+      <dl class="domaines">
+        <div><dt>Cloud</dt><dd><button data-chez="veolia edifixio stellantis sncf">AWS</button><button data-chez="edifixio">Lambda</button><button data-chez="edifixio">DynamoDB</button><button data-chez="veolia">EC2, RDS, S3</button><button data-chez="sncf">Azure</button><button data-chez="bnp">IBM Cloud</button></dd></div>
+        <div><dt>Conteneurs</dt><dd><button data-chez="edifixio">Kubernetes</button><button data-chez="edifixio">AWS EKS</button><button data-chez="veolia">AWS ECS</button><span>Docker, AWS ECR</span></dd></div>
+        <div><dt>CI/CD</dt><dd><button data-chez="edf sncf">Jenkins</button><button data-chez="edifixio edf sncf">GitLab</button><button data-chez="stellantis">TeamCity</button><button data-chez="edifixio stellantis bnp edf">Git</button></dd></div>
+        <div><dt>Infrastructure as Code</dt><dd><button data-chez="edifixio stellantis bnp">Terraform</button><button data-chez="stellantis bnp edf">Ansible</button></dd></div>
+        <div><dt>Monitoring</dt><dd><button data-chez="veolia edifixio stellantis">CloudWatch</button><button data-chez="edifixio bnp">Grafana</button><button data-chez="sncf">Datadog</button><span>Prometheus, cAdvisor, Node Exporter</span></dd></div>
+        <div><dt>Réseau et sécurité</dt><dd><button data-chez="edf sncf">Vault</button><button data-chez="edf">OpenBao</button><button data-chez="bnp">OpenVPN</button><button data-chez="veolia">VPC</button><span>AWS Secrets Manager</span></dd></div>
+        <div><dt>Scripts et systèmes</dt><dd><button data-chez="edifixio">Python</button><button data-chez="veolia bnp edf">Bash</button><button data-chez="veolia">PowerShell</button><button data-chez="edf">Linux</button><button data-chez="edf">Windows</button></dd></div>
+        <div><dt>Méthodes</dt><dd><button data-chez="bnp edf sncf">ServiceNow</button><button data-chez="stellantis">Jira</button><button data-chez="stellantis">Confluence</button></dd></div>
+      </dl>
+      <ul class="clients" aria-label="Clients">
+        <li><button data-client="sncf">SNCF Réseau</button></li>
+        <li><button data-client="edf">EDF</button></li>
+        <li><button data-client="bnp">BNP Paribas</button></li>
+        <li><button data-client="stellantis">Stellantis</button></li>
+        <li><button data-client="edifixio">Edifixio</button></li>
+        <li><button data-client="veolia">Veolia</button></li>
+      </ul>
+      <p class="reponse" id="reponse" role="status" hidden></p>
+    </div>
   </div>
 </section>
 
-<section id="certifications" aria-labelledby="t-cert">
-  <div class="wrap duo">
-    <div>
-      <h2 id="t-cert">Certifications</h2>
-      <ul class="titres">
-        <li><strong>AWS Certified Solutions Architect, Associate</strong><span>Obtenue en décembre 2024</span></li>
-        <li><strong>HashiCorp Certified: Terraform Associate</strong><span>Obtenue en juillet 2024</span></li>
-        <li><strong>AWS Certified Cloud Practitioner</strong><span>Obtenue en mai 2022</span></li>
-      </ul>
-    </div>
-    <div>
-      <h2>Formations</h2>
-      <ul class="titres">
-        <li><strong>Concepteur DevOps</strong><span>Passerelle des Métiers du Numérique, Nanterre, 2020 à 2021</span></li>
-        <li><strong>Architecture web et digital</strong><span>Digital School of Paris, 2018 à 2019</span></li>
-      </ul>
-    </div>
+<section id="certifications" class="teinte" aria-labelledby="t-cert">
+  <div class="wrap">
+    <h2 id="t-cert">Certifications et formations</h2>
+    <ul class="billets">
+      <li><strong>Solutions Architect, Associate</strong><span>AWS Certified</span><time datetime="2024-12">Déc. 2024</time></li>
+      <li><strong>Terraform Associate</strong><span>HashiCorp Certified</span><time datetime="2024-07">Juil. 2024</time></li>
+      <li><strong>Cloud Practitioner</strong><span>AWS Certified</span><time datetime="2022-05">Mai 2022</time></li>
+    </ul>
+    <ul class="formations">
+      <li><strong>Concepteur DevOps</strong>, Passerelle des Métiers du Numérique, Nanterre, 2020 à 2021</li>
+      <li><strong>Architecture web et digital</strong>, Digital School of Paris, 2018 à 2019</li>
+      <li><strong>Langues</strong> : français (langue maternelle), anglais technique</li>
+    </ul>
   </div>
 </section>
 
@@ -232,7 +251,7 @@
 <section id="contact" class="aplat" aria-labelledby="t-contact">
   <div class="wrap duo">
     <div>
-      <h2 id="t-contact">Me contacter</h2>
+      <h2 id="t-contact">Prochain arrêt&nbsp;: votre projet&nbsp;?</h2>
       <p>Un poste, une mission ou une question technique : écrivez-moi avec le formulaire, par email ou sur LinkedIn.</p>
       <ul class="liens">
         <li><a href="mailto:ivan.tankeu@outlook.com">ivan.tankeu@outlook.com</a></li>
