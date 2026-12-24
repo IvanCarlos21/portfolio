@@ -4,6 +4,10 @@
 # Fichiers de travail du logo (la version utilisée est dans public/)
 /*.png
 
+# Notes de travail locales
+CLAUDE.md
+CLAUDE.local.md
+
 .vercel
 .impeccable/
 .claude/
